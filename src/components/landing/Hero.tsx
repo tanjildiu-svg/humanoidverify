@@ -55,19 +55,19 @@ export function Hero() {
           <div className="mt-4 sm:mt-5 flex flex-wrap items-center gap-3 sm:gap-4">
             <button
               type="button"
+              aria-expanded={showEmail}
               onClick={() => setShowEmail((s) => !s)}
               className="btn-3d group relative inline-flex items-center gap-2 px-6 sm:px-8 py-3 bg-primary text-primary-foreground font-mono text-[11px] sm:text-xs uppercase tracking-[0.25em] rounded-sm transition-transform duration-200 hover:scale-[1.03]"
             >
-              <span className="relative z-10">Inquire to Purchase</span>
+              <span className="relative z-10">{showEmail ? "Hide Email" : "Inquire to Purchase"}</span>
             </button>
-            {showEmail && (
-              <a
-                href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
-                className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.2em] text-cyan hover:underline break-all email-reveal"
-              >
-                tanjildiu@gmail.com
-              </a>
-            )}
+            <a
+              href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
+              key={showEmail ? "open" : "closed"}
+              className={`font-mono text-[11px] sm:text-xs uppercase tracking-[0.2em] text-cyan hover:underline break-all email-reveal ${showEmail ? "inline-block" : "hidden"}`}
+            >
+              tanjildiu@gmail.com
+            </a>
           </div>
 
           {/* stat strip */}
