@@ -21,9 +21,9 @@ const features = [
 
 export function Features() {
   return (
-    <section id="protocol" className="relative py-32 px-6 lg:px-12 noise scroll-mt-24">
+    <section id="protocol" className="relative py-16 md:py-20 px-6 lg:px-12 noise scroll-mt-24">
       <div className="max-w-7xl mx-auto">
-        <div className="flex items-end justify-between mb-16 flex-wrap gap-6">
+        <div className="flex items-end justify-between mb-10 flex-wrap gap-6">
           <div>
             <div className="font-mono text-xs uppercase tracking-[0.3em] text-cyan mb-4">
               — The Protocol
@@ -51,10 +51,10 @@ export function Features() {
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-cyan">
                 {f.tag}
               </div>
-              <h3 className="font-display text-2xl font-semibold mt-4">{f.title}</h3>
-              <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{f.body}</p>
+              <h3 className="font-display text-2xl font-semibold mt-3">{f.title}</h3>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{f.body}</p>
 
-              <div className="mt-8 pt-6 border-t border-border space-y-2.5">
+              <div className="mt-5 pt-4 border-t border-border space-y-2">
                 {f.points.map((p) => (
                   <div key={p} className="flex items-center gap-3 font-mono text-xs">
                     <span className="w-1 h-1 bg-primary rounded-full" />
@@ -67,13 +67,13 @@ export function Features() {
           ))}
         </div>
 
-        <div id="docs" className="scroll-mt-24 mt-24 grid md:grid-cols-2 gap-6 items-center">
+        <div id="docs" className="scroll-mt-24 mt-14 grid md:grid-cols-2 gap-6 items-center">
           <div>
             <div className="font-mono text-xs uppercase tracking-[0.3em] text-cyan mb-4">— Documentation</div>
             <h3 className="font-display text-3xl md:text-4xl font-bold tracking-tight">
               Integration <span className="text-gradient">specifications.</span>
             </h3>
-            <p className="mt-4 text-sm md:text-base text-muted-foreground max-w-lg leading-relaxed">
+            <p className="mt-3 text-sm md:text-base text-muted-foreground max-w-lg leading-relaxed">
               Reference architecture, SDK manifests, signing schemas, and audit hooks. Full technical
               documentation is delivered to the acquiring party upon transfer of the domain.
             </p>
