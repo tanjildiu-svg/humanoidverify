@@ -26,7 +26,7 @@ export function Hero() {
             Premium Domain — For Sale
           </div>
 
-          <h1 className="font-display text-[1.85rem] leading-[1.05] sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
+          <h1 className="font-display text-[1.75rem] leading-[1.05] sm:text-4xl md:text-[2.4rem] lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
             <span className="block text-foreground">The Universal</span>
             <span className="block text-foreground">Standard</span>
             <span
