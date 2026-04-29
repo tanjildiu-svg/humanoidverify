@@ -5,7 +5,7 @@ export function Hero() {
   const [showEmail, setShowEmail] = useState(false);
 
   return (
-    <section id="top" className="relative h-[100svh] min-h-[640px] pt-16 overflow-hidden flex items-center scroll-mt-0">
+    <section id="top" className="relative md:h-[100svh] md:min-h-[640px] min-h-[100svh] pt-16 overflow-hidden flex items-center scroll-mt-0">
       {/* Wireframe terrain */}
       <div className="absolute inset-0 grid-terrain pointer-events-none opacity-70" />
 
@@ -18,15 +18,15 @@ export function Hero() {
       {/* Scan line */}
       <div className="absolute inset-x-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent scan-line pointer-events-none" />
 
-      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-3 sm:py-4 lg:py-6 grid lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-center">
+      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-3 sm:py-4 lg:py-6 grid md:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-center">
         {/* LEFT */}
-        <div className="lg:col-span-7 relative z-10 order-2 lg:order-1">
+        <div className="md:col-span-7 relative z-10 order-2 md:order-1">
           <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-3 sm:mb-4 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
             Premium Domain — For Sale
           </div>
 
-          <h1 className="font-display text-[1.85rem] leading-[1.05] sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
+          <h1 className="font-display text-[1.75rem] leading-[1.05] sm:text-4xl md:text-[2.4rem] lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
             <span className="block text-foreground">The Universal</span>
             <span className="block text-foreground">Standard</span>
             <span
@@ -85,7 +85,7 @@ export function Hero() {
         </div>
 
         {/* RIGHT — robot */}
-        <div className="lg:col-span-5 relative h-[38vh] sm:h-[50vh] lg:h-[82vh] order-1 lg:order-2 perspective-card">
+        <div className="md:col-span-5 relative h-[38vh] sm:h-[44vh] md:h-[78vh] lg:h-[82vh] order-1 md:order-2 perspective-card">
           <div className="absolute -inset-16 sm:-inset-20 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
           <img
             src={robot}
@@ -113,11 +113,11 @@ export function Hero() {
             <div key={c} className={`absolute ${c} w-6 h-6 sm:w-8 sm:h-8 border-primary/60`} />
           ))}
           {/* Floating data tag */}
-          <div className="absolute top-1/4 -left-2 lg:left-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d">
+          <div className="absolute top-1/4 -left-2 md:left-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d">
             <div className="text-muted-foreground">Identity Hash</div>
             <div className="text-cyan mt-1">0xA7F2...91DC</div>
           </div>
-          <div className="absolute bottom-1/4 -right-2 lg:right-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d-delay">
+          <div className="absolute bottom-1/4 -right-2 md:right-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d-delay">
             <div className="text-muted-foreground">Attestation</div>
             <div className="text-cyan mt-1 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
