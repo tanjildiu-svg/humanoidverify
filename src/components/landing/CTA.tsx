@@ -13,7 +13,7 @@ export function CTA() {
         </div>
         <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">
           HumanoidVerify.com <br />
-          <span className="text-gradient">is for sale.</span>
+          <span className="text-gradient">premium domain is for sale.</span>
         </h2>
         <p className="mt-6 md:mt-8 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
           A category-defining brand for the humanoid robotics era. Own the universal

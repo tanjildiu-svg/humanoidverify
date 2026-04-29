@@ -28,18 +28,24 @@ export function Hero() {
 
           <h1 className="font-display text-[1.85rem] leading-[1.05] sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
             <span className="block text-foreground">The Universal</span>
-            <span className="block text-foreground">Standard for</span>
-            <span className="block text-gradient">Humanoid</span>
+            <span className="block text-foreground">Standard</span>
             <span
-              className="block text-cyan"
-              style={{ textShadow: "0 0 30px oklch(0.82 0.18 200 / 0.55)" }}
+              className="block italic"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                background: "linear-gradient(135deg, oklch(0.82 0.18 200), oklch(0.78 0.22 320))",
+                WebkitBackgroundClip: "text",
+                WebkitTextFillColor: "transparent",
+                backgroundClip: "text",
+                textShadow: "0 0 40px oklch(0.82 0.18 200 / 0.35)",
+              }}
             >
-              Verify.
+              for Humanoid Verify.
             </span>
           </h1>
 
           <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base text-muted-foreground max-w-xl leading-relaxed">
-            <span className="text-foreground font-semibold">HumanoidVerify.com</span> — the category-defining domain for
+            <span className="text-foreground font-semibold">HumanoidVerify.com</span> — the category-defining premium domain for
             cryptographic identity in the robotics era. Available now for acquisition.
           </p>
 
