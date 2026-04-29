@@ -18,9 +18,9 @@ export function Hero() {
       <div className="relative max-w-7xl mx-auto px-6 lg:px-12 pt-20 lg:pt-28 pb-32 grid lg:grid-cols-12 gap-12 items-center">
         {/* LEFT */}
         <div className="lg:col-span-7 relative z-10">
-          <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-border rounded-full mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+          <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
-            Protocol v2.4 — Live
+            Premium Domain — For Sale
           </div>
 
           <h1 className="font-display text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-[0.95] tracking-tight">
@@ -33,18 +33,24 @@ export function Hero() {
           </h1>
 
           <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Cryptographic identity for the robotics era. Verifiable proof of personhood,
-            machine attestation, and regulatory-grade compliance — built into one protocol.
+            <span className="text-foreground font-semibold">HumanoidVerify.com</span> — the category-defining domain for
+            cryptographic identity in the robotics era. Available now for acquisition.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
-            <button className="group relative px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm glow-cyan hover:scale-[1.02] transition-transform">
-              <span className="relative z-10">Inquire Access</span>
+            <a
+              href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20HumanoidVerify.com.%0A%0AOffer%3A%20%0ACompany%3A%20%0ATimeline%3A%20%0A%0AThanks."
+              className="group relative px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm glow-cyan hover:scale-[1.02] transition-transform"
+            >
+              <span className="relative z-10">Inquire to Purchase</span>
               <div className="absolute inset-0 rounded-sm bg-primary opacity-0 group-hover:opacity-100 blur-xl transition-opacity" />
-            </button>
-            <button className="px-8 py-3.5 border border-border hover:border-primary/40 hover:text-cyan font-mono text-xs uppercase tracking-[0.25em] rounded-sm transition-all">
-              Read Whitepaper →
-            </button>
+            </a>
+            <a
+              href="mailto:tanjildiu@gmail.com"
+              className="px-8 py-3.5 border border-border hover:border-primary/40 hover:text-cyan font-mono text-xs uppercase tracking-[0.25em] rounded-sm transition-all"
+            >
+              tanjildiu@gmail.com →
+            </a>
           </div>
 
           {/* stat strip */}
