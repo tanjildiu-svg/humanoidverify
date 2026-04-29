@@ -1,4 +1,7 @@
+import { useState } from "react";
+
 export function CTA() {
+  const [showEmail, setShowEmail] = useState(false);
   return (
     <section id="enterprise" className="relative py-16 md:py-20 px-6 lg:px-12 overflow-hidden scroll-mt-24">
       <div className="absolute inset-0 grid-terrain opacity-60 pointer-events-none" />
@@ -20,14 +23,25 @@ export function CTA() {
           standard before your competitors do. Serious inquiries only.
         </p>
 
-        <a
-          href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition&body=Hi%2C%20I%27m%20interested%20in%20acquiring%20HumanoidVerify.com.%20Please%20share%20pricing%20and%20next%20steps."
-          className="group relative mt-6 inline-flex items-center gap-3 px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm overflow-hidden border border-primary/60 transition-all duration-500 hover:tracking-[0.35em] hover:shadow-[0_0_40px_oklch(0.82_0.18_200/0.6)]"
-        >
-          <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
-          <span className="relative z-10">Inquire</span>
-          <span className="relative z-10 inline-block transition-transform duration-500 group-hover:translate-x-1">→</span>
-        </a>
+        <div className="mt-6 flex flex-col items-center gap-3">
+          <button
+            type="button"
+            onClick={() => setShowEmail((s) => !s)}
+            className="group relative inline-flex items-center gap-3 px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm overflow-hidden border border-primary/60 transition-all duration-500 hover:tracking-[0.35em] hover:shadow-[0_0_40px_oklch(0.82_0.18_200/0.6)]"
+          >
+            <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+            <span className="relative z-10">Inquire</span>
+            <span className="relative z-10 inline-block transition-transform duration-500 group-hover:translate-x-1">→</span>
+          </button>
+          {showEmail && (
+            <a
+              href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
+              className="font-mono text-xs uppercase tracking-[0.2em] text-cyan hover:underline break-all animate-fade-in"
+            >
+              tanjildiu@gmail.com
+            </a>
+          )}
+        </div>
 
         <div className="mt-12 md:mt-16 pt-8 border-t border-border">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground text-center mb-6">
