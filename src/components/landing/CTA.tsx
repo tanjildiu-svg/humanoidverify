@@ -25,27 +25,26 @@ export function CTA() {
           <span className="text-cyan">tanjildiu@gmail.com</span>
         </div>
 
-        <div className="mt-10 flex flex-wrap justify-center gap-4">
+        <div className="mt-10 flex justify-center">
           <a
             href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20HumanoidVerify.com.%0A%0AOffer%3A%20%0ACompany%3A%20%0ATimeline%3A%20%0A%0AThanks."
             className="px-10 py-4 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm glow-cyan hover:scale-[1.02] transition-transform"
           >
             Submit Offer
           </a>
-          <a
-            href="mailto:tanjildiu@gmail.com?subject=HumanoidVerify.com%20—%20Questions"
-            className="px-10 py-4 border border-border hover:border-primary/40 hover:text-cyan font-mono text-xs uppercase tracking-[0.25em] rounded-sm transition-all"
-          >
-            Ask a Question
-          </a>
         </div>
 
-        <div className="mt-24 pt-12 border-t border-border grid grid-cols-2 md:grid-cols-4 gap-8 opacity-50">
-          {["BOSTON DYNAMICS", "FIGURE", "AGILITY", "1X TECH"].map((c) => (
-            <div key={c} className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground text-center">
-              {c}
-            </div>
-          ))}
+        <div className="mt-24 pt-12 border-t border-border">
+          <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground text-center mb-8">
+            Relevant to leaders in
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 opacity-60">
+            {["TESLA", "XAI", "BOSTON DYNAMICS", "FIGURE", "AGILITY", "1X TECH"].map((c) => (
+              <div key={c} className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground text-center">
+                {c}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

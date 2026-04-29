@@ -45,12 +45,9 @@ export function Hero() {
               <span className="relative z-10">Inquire to Purchase</span>
               <div className="absolute inset-0 rounded-sm bg-primary opacity-0 group-hover:opacity-100 blur-xl transition-opacity" />
             </a>
-            <a
-              href="mailto:tanjildiu@gmail.com"
-              className="px-8 py-3.5 border border-border hover:border-primary/40 hover:text-cyan font-mono text-xs uppercase tracking-[0.25em] rounded-sm transition-all"
-            >
-              tanjildiu@gmail.com →
-            </a>
+            <span className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              tanjildiu@gmail.com
+            </span>
           </div>
 
           {/* stat strip */}
