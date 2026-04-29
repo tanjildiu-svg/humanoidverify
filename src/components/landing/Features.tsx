@@ -66,6 +66,26 @@ export function Features() {
             </div>
           ))}
         </div>
+
+        <div id="docs" className="scroll-mt-24 mt-24 grid md:grid-cols-2 gap-6 items-center">
+          <div>
+            <div className="font-mono text-xs uppercase tracking-[0.3em] text-cyan mb-4">— Documentation</div>
+            <h3 className="font-display text-3xl md:text-4xl font-bold tracking-tight">
+              Integration <span className="text-gradient">specifications.</span>
+            </h3>
+            <p className="mt-4 text-sm md:text-base text-muted-foreground max-w-lg leading-relaxed">
+              Reference architecture, SDK manifests, signing schemas, and audit hooks. Full technical
+              documentation is delivered to the acquiring party upon transfer of the domain.
+            </p>
+          </div>
+          <div className="glass rounded-sm p-6 font-mono text-xs leading-relaxed">
+            <div className="text-cyan mb-3">// humanoid-verify.spec</div>
+            <div className="text-muted-foreground">POST /v1/attest</div>
+            <div className="text-muted-foreground">→ <span className="text-foreground">{"{ unit_id, sig, tpm_quote }"}</span></div>
+            <div className="text-muted-foreground mt-2">RESPONSE 200</div>
+            <div className="text-muted-foreground">← <span className="text-foreground">{"{ verified: true, hash }"}</span></div>
+          </div>
+        </div>
       </div>
     </section>
   );
