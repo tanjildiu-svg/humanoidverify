@@ -22,12 +22,7 @@ export function Nav() {
           <a href="#docs" onClick={(e) => handleNav(e, "docs")} className="hover:text-foreground transition-colors">Docs</a>
           <a href="#enterprise" onClick={(e) => handleNav(e, "enterprise")} className="hover:text-foreground transition-colors">Enterprise</a>
         </div>
-        <a
-          href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
-          className="text-xs font-mono uppercase tracking-widest px-4 py-2 border border-primary/40 text-cyan hover:bg-primary/10 hover:glow-cyan-sm transition-all rounded-sm"
-        >
-          Inquire
-        </a>
+        <span className="w-[1px]" />
       </div>
     </nav>
   );
