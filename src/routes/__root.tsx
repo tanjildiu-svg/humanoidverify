@@ -29,8 +29,16 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "HumanoidVerify" },
+      { title: "Humanoid Verify" },
       { name: "description", content: "The universal standard for humanoid authentication." },
+      { property: "og:title", content: "Humanoid Verify" },
+      { name: "twitter:title", content: "Humanoid Verify" },
+      { property: "og:description", content: "The universal standard for humanoid authentication." },
+      { name: "twitter:description", content: "The universal standard for humanoid authentication." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8bbc202e-4cf8-4b71-8d1b-64d8ac178577/id-preview-f8712c19--d5bb3baa-1753-4f14-bad1-205dd59136cc.lovable.app-1777483282729.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8bbc202e-4cf8-4b71-8d1b-64d8ac178577/id-preview-f8712c19--d5bb3baa-1753-4f14-bad1-205dd59136cc.lovable.app-1777483282729.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:type", content: "website" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
