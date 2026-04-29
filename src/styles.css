@@ -72,9 +72,10 @@
   --gradient-radial: radial-gradient(circle at 70% 50%, oklch(0.82 0.18 200 / 0.15), transparent 60%);
   --gradient-text: linear-gradient(135deg, oklch(0.98 0.005 240) 0%, oklch(0.82 0.18 200) 100%);
 
-  --shadow-glow: 0 0 40px oklch(0.82 0.18 200 / 0.4), 0 0 80px oklch(0.82 0.18 200 / 0.2);
-  --shadow-glow-sm: 0 0 20px oklch(0.82 0.18 200 / 0.5);
-  --shadow-card: 0 8px 32px oklch(0 0 0 / 0.6), inset 0 1px 0 oklch(1 0 0 / 0.06);
+  --shadow-glow: 0 0 24px oklch(0.82 0.18 200 / 0.35), 0 0 60px oklch(0.82 0.18 200 / 0.18);
+  --shadow-glow-sm: 0 0 14px oklch(0.82 0.18 200 / 0.4);
+  --shadow-card: 0 4px 16px oklch(0 0 0 / 0.35), inset 0 1px 0 oklch(1 0 0 / 0.05);
+  --shadow-3d: 0 10px 30px -10px oklch(0 0 0 / 0.5), 0 20px 50px -20px oklch(0.82 0.18 200 / 0.18);
 
   --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -162,5 +163,49 @@
   @keyframes scan {
     0% { transform: translateY(-100%); }
     100% { transform: translateY(100vh); }
+  }
+  .perspective-card {
+    perspective: 1400px;
+  }
+  .card-3d {
+    transform: rotateY(-6deg) rotateX(2deg);
+    transform-style: preserve-3d;
+    box-shadow: var(--shadow-3d);
+    transition: transform 0.6s var(--transition-smooth);
+  }
+  .card-3d:hover {
+    transform: rotateY(-3deg) rotateX(1deg) translateY(-4px);
+  }
+  .tilt-3d {
+    transform: perspective(1200px) rotateX(4deg);
+    transform-origin: 0 50%;
+  }
+  .btn-3d {
+    box-shadow:
+      0 1px 0 oklch(1 0 0 / 0.4) inset,
+      0 -2px 0 oklch(0 0 0 / 0.25) inset,
+      0 8px 20px -6px oklch(0.82 0.18 200 / 0.55);
+    transform: translateZ(0);
+    transition: transform 0.2s var(--transition-smooth), box-shadow 0.2s var(--transition-smooth);
+  }
+  .btn-3d:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 1px 0 oklch(1 0 0 / 0.5) inset,
+      0 -2px 0 oklch(0 0 0 / 0.25) inset,
+      0 14px 28px -8px oklch(0.82 0.18 200 / 0.7);
+  }
+  .btn-3d:active {
+    transform: translateY(0);
+  }
+  .float-3d {
+    animation: float-y 6s ease-in-out infinite;
+  }
+  .float-3d-delay {
+    animation: float-y 7s ease-in-out -2s infinite;
+  }
+  @keyframes float-y {
+    0%, 100% { transform: translateY(0) translateZ(40px); }
+    50% { transform: translateY(-8px) translateZ(40px); }
   }
 }
