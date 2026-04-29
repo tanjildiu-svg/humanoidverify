@@ -117,7 +117,7 @@ export function Hero() {
             <div className="text-muted-foreground">Identity Hash</div>
             <div className="text-cyan mt-1">0xA7F2...91DC</div>
           </div>
-          <div className="absolute bottom-1/4 -right-2 lg:right-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d-delay">
+          <div className="absolute bottom-1/4 -right-2 md:right-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d-delay">
             <div className="text-muted-foreground">Attestation</div>
             <div className="text-cyan mt-1 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
