@@ -1,6 +1,6 @@
 export function CTA() {
   return (
-    <section id="enterprise" className="relative py-24 md:py-32 px-6 lg:px-12 overflow-hidden">
+    <section id="enterprise" className="relative py-24 md:py-32 px-6 lg:px-12 overflow-hidden scroll-mt-24">
       <div className="absolute inset-0 grid-terrain opacity-60 pointer-events-none" />
       <div
         className="absolute inset-0 pointer-events-none"
