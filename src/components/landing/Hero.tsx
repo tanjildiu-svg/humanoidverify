@@ -5,7 +5,7 @@ export function Hero() {
   const [showEmail, setShowEmail] = useState(false);
 
   return (
-    <section id="top" className="relative h-[100svh] min-h-[640px] pt-16 overflow-hidden flex items-center scroll-mt-0">
+    <section id="top" className="relative md:h-[100svh] md:min-h-[640px] min-h-[100svh] pt-16 overflow-hidden flex items-center scroll-mt-0">
       {/* Wireframe terrain */}
       <div className="absolute inset-0 grid-terrain pointer-events-none opacity-70" />
 
