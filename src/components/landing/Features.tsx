@@ -59,9 +59,6 @@ export function Features() {
                 ))}
               </div>
 
-              <div className="mt-8 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan opacity-60 group-hover:opacity-100 transition-opacity cursor-pointer">
-                Inquire →
-              </div>
             </div>
           ))}
         </div>
