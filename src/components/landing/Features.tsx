@@ -21,7 +21,7 @@ const features = [
 
 export function Features() {
   return (
-    <section id="protocol" className="relative py-32 px-6 lg:px-12 noise">
+    <section id="protocol" className="relative py-32 px-6 lg:px-12 noise scroll-mt-24">
       <div className="max-w-7xl mx-auto">
         <div className="flex items-end justify-between mb-16 flex-wrap gap-6">
           <div>
@@ -40,8 +40,12 @@ export function Features() {
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {features.map((f) => (
-            <div key={f.title} className="glass glass-hover rounded-sm p-8 group relative overflow-hidden">
+          {features.map((f, i) => (
+            <div
+              key={f.title}
+              id={i === 1 ? "compliance" : i === 2 ? "docs" : undefined}
+              className="glass glass-hover rounded-sm p-8 group relative overflow-hidden scroll-mt-24"
+            >
               <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
 
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-cyan">
