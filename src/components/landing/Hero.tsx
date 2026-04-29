@@ -113,7 +113,7 @@ export function Hero() {
             <div key={c} className={`absolute ${c} w-6 h-6 sm:w-8 sm:h-8 border-primary/60`} />
           ))}
           {/* Floating data tag */}
-          <div className="absolute top-1/4 -left-2 lg:left-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d">
+          <div className="absolute top-1/4 -left-2 md:left-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d">
             <div className="text-muted-foreground">Identity Hash</div>
             <div className="text-cyan mt-1">0xA7F2...91DC</div>
           </div>
