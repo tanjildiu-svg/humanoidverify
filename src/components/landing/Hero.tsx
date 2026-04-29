@@ -5,9 +5,9 @@ export function Hero() {
   const [showEmail, setShowEmail] = useState(false);
 
   return (
-    <section className="relative min-h-[calc(100vh-4rem)] pt-16 overflow-hidden noise flex items-center">
+    <section className="relative min-h-[calc(100svh-4rem)] pt-16 overflow-hidden flex items-center">
       {/* Wireframe terrain */}
-      <div className="absolute inset-0 grid-terrain pointer-events-none" />
+      <div className="absolute inset-0 grid-terrain pointer-events-none opacity-70" />
 
       {/* Cyan radial glow */}
       <div
@@ -18,40 +18,43 @@ export function Hero() {
       {/* Scan line */}
       <div className="absolute inset-x-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent scan-line pointer-events-none" />
 
-      <div className="relative w-full max-w-7xl mx-auto px-6 lg:px-12 py-8 lg:py-12 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-6 sm:py-8 lg:py-12 grid lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
         {/* LEFT */}
-        <div className="lg:col-span-7 relative z-10">
-          <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-6 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
+        <div className="lg:col-span-7 relative z-10 order-2 lg:order-1">
+          <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-5 sm:mb-6 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
             Premium Domain — For Sale
           </div>
 
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl font-bold leading-[0.95] tracking-tight">
+          <h1 className="font-display text-[2.25rem] leading-[1.02] sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl font-bold tracking-tight tilt-3d">
             <span className="block text-foreground">The Universal</span>
             <span className="block text-foreground">Standard for</span>
             <span className="block text-gradient">Humanoid</span>
-            <span className="block text-cyan" style={{ textShadow: "0 0 40px oklch(0.82 0.18 200 / 0.6)" }}>
+            <span
+              className="block text-cyan"
+              style={{ textShadow: "0 0 30px oklch(0.82 0.18 200 / 0.55)" }}
+            >
               Verify.
             </span>
           </h1>
 
-          <p className="mt-6 text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed">
+          <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed">
             <span className="text-foreground font-semibold">HumanoidVerify.com</span> — the category-defining domain for
             cryptographic identity in the robotics era. Available now for acquisition.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-4">
+          <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
             <button
               type="button"
               onClick={() => setShowEmail((s) => !s)}
-              className="group relative px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm glow-cyan hover:scale-[1.02] transition-transform"
+              className="btn-3d group relative px-6 sm:px-8 py-3 sm:py-3.5 bg-primary text-primary-foreground font-mono text-[11px] sm:text-xs uppercase tracking-[0.25em] rounded-sm"
             >
               <span className="relative z-10">Inquire to Purchase</span>
             </button>
             {showEmail && (
               <a
                 href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
-                className="font-mono text-xs uppercase tracking-[0.2em] text-cyan hover:underline"
+                className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.2em] text-cyan hover:underline break-all"
               >
                 tanjildiu@gmail.com
               </a>
@@ -59,15 +62,15 @@ export function Hero() {
           </div>
 
           {/* stat strip */}
-          <div className="mt-10 grid grid-cols-3 gap-4 sm:gap-8 max-w-lg border-t border-border pt-6">
+          <div className="mt-8 sm:mt-10 grid grid-cols-3 gap-3 sm:gap-8 max-w-lg border-t border-border pt-5 sm:pt-6">
             {[
               { v: "12.4M", l: "Verified Units" },
               { v: "99.999%", l: "Attestation" },
               { v: "47", l: "Jurisdictions" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="font-mono text-xl sm:text-2xl text-cyan">{s.v}</div>
-                <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mt-1">
+                <div className="font-mono text-lg sm:text-2xl text-cyan">{s.v}</div>
+                <div className="font-mono text-[9px] sm:text-[10px] uppercase tracking-widest text-muted-foreground mt-1">
                   {s.l}
                 </div>
               </div>
@@ -76,18 +79,20 @@ export function Hero() {
         </div>
 
         {/* RIGHT — robot */}
-        <div className="lg:col-span-5 relative h-[40vh] sm:h-[50vh] lg:h-[75vh]">
-          <div className="absolute -inset-20 bg-primary/10 blur-[120px] rounded-full pointer-events-none" />
+        <div className="lg:col-span-5 relative h-[42vh] sm:h-[55vh] lg:h-[78vh] order-1 lg:order-2 perspective-card">
+          <div className="absolute -inset-16 sm:-inset-20 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
           <img
             src={robot}
             alt="HumanoidVerify cryptographic humanoid authentication robot"
             width={1080}
             height={1600}
-            className="relative h-full w-full object-cover object-center rounded-sm"
+            className="relative h-full w-full object-cover object-top rounded-sm card-3d"
             style={{
-              maskImage: "linear-gradient(to bottom, black 70%, transparent 100%), linear-gradient(to left, black 80%, transparent 100%)",
+              maskImage:
+                "linear-gradient(to bottom, black 75%, transparent 100%), linear-gradient(to left, black 85%, transparent 100%)",
               maskComposite: "intersect",
-              WebkitMaskImage: "linear-gradient(to bottom, black 70%, transparent 100%), linear-gradient(to left, black 80%, transparent 100%)",
+              WebkitMaskImage:
+                "linear-gradient(to bottom, black 75%, transparent 100%), linear-gradient(to left, black 85%, transparent 100%)",
               WebkitMaskComposite: "source-in",
             }}
           />
@@ -98,14 +103,14 @@ export function Hero() {
             "bottom-0 left-0 border-b border-l",
             "bottom-0 right-0 border-b border-r",
           ].map((c) => (
-            <div key={c} className={`absolute ${c} w-8 h-8 border-primary/60`} />
+            <div key={c} className={`absolute ${c} w-6 h-6 sm:w-8 sm:h-8 border-primary/60`} />
           ))}
           {/* Floating data tag */}
-          <div className="absolute top-1/3 -left-2 lg:left-0 glass px-4 py-3 rounded-sm font-mono text-[10px] uppercase tracking-widest hidden md:block">
+          <div className="absolute top-1/4 -left-2 lg:left-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d">
             <div className="text-muted-foreground">Identity Hash</div>
             <div className="text-cyan mt-1">0xA7F2...91DC</div>
           </div>
-          <div className="absolute bottom-1/4 -right-2 lg:right-0 glass px-4 py-3 rounded-sm font-mono text-[10px] uppercase tracking-widest hidden md:block">
+          <div className="absolute bottom-1/4 -right-2 lg:right-0 glass px-3 py-2 sm:px-4 sm:py-3 rounded-sm font-mono text-[9px] sm:text-[10px] uppercase tracking-widest hidden sm:block float-3d-delay">
             <div className="text-muted-foreground">Attestation</div>
             <div className="text-cyan mt-1 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
