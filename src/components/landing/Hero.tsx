@@ -79,20 +79,21 @@ export function Hero() {
         </div>
 
         {/* RIGHT — robot */}
-        <div className="lg:col-span-5 relative h-[42vh] sm:h-[55vh] lg:h-[78vh] order-1 lg:order-2 perspective-card">
+        <div className="lg:col-span-5 relative h-[50vh] sm:h-[60vh] lg:h-[78vh] order-1 lg:order-2 perspective-card">
           <div className="absolute -inset-16 sm:-inset-20 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
           <img
             src={robot}
             alt="HumanoidVerify cryptographic humanoid authentication robot"
             width={1080}
             height={1600}
-            className="relative h-full w-full object-cover object-top rounded-sm card-3d"
+            className="relative h-full w-full object-cover rounded-sm card-3d"
             style={{
+              objectPosition: "center 15%",
               maskImage:
-                "linear-gradient(to bottom, black 75%, transparent 100%), linear-gradient(to left, black 85%, transparent 100%)",
+                "linear-gradient(to bottom, black 80%, transparent 100%), linear-gradient(to left, black 88%, transparent 100%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(to bottom, black 75%, transparent 100%), linear-gradient(to left, black 85%, transparent 100%)",
+                "linear-gradient(to bottom, black 80%, transparent 100%), linear-gradient(to left, black 88%, transparent 100%)",
               WebkitMaskComposite: "source-in",
             }}
           />
