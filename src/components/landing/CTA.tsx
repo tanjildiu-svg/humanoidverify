@@ -22,10 +22,9 @@ export function CTA() {
 
         <a
           href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
-          className="mt-10 inline-flex items-center gap-3 px-5 py-3 glass rounded-sm font-mono text-sm hover:border-primary/40 transition-colors"
+          className="btn-3d mt-10 inline-flex items-center gap-3 px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm"
         >
-          <span className="text-muted-foreground uppercase tracking-widest text-[10px]">Contact</span>
-          <span className="text-cyan">tanjildiu@gmail.com</span>
+          Inquire
         </a>
 
         <div className="mt-20 md:mt-24 pt-12 border-t border-border">
