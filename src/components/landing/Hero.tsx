@@ -18,7 +18,7 @@ export function Hero() {
       {/* Scan line */}
       <div className="absolute inset-x-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent scan-line pointer-events-none" />
 
-      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-3 sm:py-4 lg:py-6 grid lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-center">
+      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-3 sm:py-4 lg:py-6 grid md:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-center">
         {/* LEFT */}
         <div className="lg:col-span-7 relative z-10 order-2 lg:order-1">
           <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-3 sm:mb-4 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
