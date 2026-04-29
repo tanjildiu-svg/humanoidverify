@@ -85,7 +85,7 @@ export function Hero() {
         </div>
 
         {/* RIGHT — robot */}
-        <div className="lg:col-span-5 relative h-[38vh] sm:h-[50vh] lg:h-[82vh] order-1 lg:order-2 perspective-card">
+        <div className="md:col-span-5 relative h-[38vh] sm:h-[44vh] md:h-[78vh] lg:h-[82vh] order-1 md:order-2 perspective-card">
           <div className="absolute -inset-16 sm:-inset-20 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
           <img
             src={robot}
