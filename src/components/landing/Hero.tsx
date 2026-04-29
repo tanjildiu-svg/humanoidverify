@@ -5,7 +5,7 @@ export function Hero() {
   const [showEmail, setShowEmail] = useState(false);
 
   return (
-    <section className="relative min-h-[calc(100svh-4rem)] pt-16 overflow-hidden flex items-center">
+    <section id="top" className="relative h-[100svh] min-h-[640px] pt-16 overflow-hidden flex items-center scroll-mt-0">
       {/* Wireframe terrain */}
       <div className="absolute inset-0 grid-terrain pointer-events-none opacity-70" />
 
@@ -18,15 +18,15 @@ export function Hero() {
       {/* Scan line */}
       <div className="absolute inset-x-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent scan-line pointer-events-none" />
 
-      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-6 sm:py-8 lg:py-12 grid lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
+      <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 py-3 sm:py-4 lg:py-6 grid lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-center">
         {/* LEFT */}
         <div className="lg:col-span-7 relative z-10 order-2 lg:order-1">
-          <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-5 sm:mb-6 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
+          <div className="inline-flex items-center gap-3 px-3 py-1.5 border border-primary/50 bg-primary/10 rounded-full mb-3 sm:mb-4 font-mono text-[10px] uppercase tracking-[0.25em] text-cyan glow-cyan-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-primary pulse-cyan" />
             Premium Domain — For Sale
           </div>
 
-          <h1 className="font-display text-[2.25rem] leading-[1.02] sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl font-bold tracking-tight tilt-3d">
+          <h1 className="font-display text-[1.85rem] leading-[1.05] sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
             <span className="block text-foreground">The Universal</span>
             <span className="block text-foreground">Standard for</span>
             <span className="block text-gradient">Humanoid</span>
@@ -38,16 +38,16 @@ export function Hero() {
             </span>
           </h1>
 
-          <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed">
+          <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base text-muted-foreground max-w-xl leading-relaxed">
             <span className="text-foreground font-semibold">HumanoidVerify.com</span> — the category-defining domain for
             cryptographic identity in the robotics era. Available now for acquisition.
           </p>
 
-          <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+          <div className="mt-4 sm:mt-5 flex flex-wrap items-center gap-3 sm:gap-4">
             <button
               type="button"
               onClick={() => setShowEmail((s) => !s)}
-              className="btn-3d group relative px-6 sm:px-8 py-3 sm:py-3.5 bg-primary text-primary-foreground font-mono text-[11px] sm:text-xs uppercase tracking-[0.25em] rounded-sm"
+              className="btn-3d group relative px-6 sm:px-8 py-3 bg-primary text-primary-foreground font-mono text-[11px] sm:text-xs uppercase tracking-[0.25em] rounded-sm"
             >
               <span className="relative z-10">Inquire to Purchase</span>
             </button>
@@ -62,14 +62,14 @@ export function Hero() {
           </div>
 
           {/* stat strip */}
-          <div className="mt-8 sm:mt-10 grid grid-cols-3 gap-3 sm:gap-8 max-w-lg border-t border-border pt-5 sm:pt-6">
+          <div className="mt-5 sm:mt-6 grid grid-cols-3 gap-3 sm:gap-8 max-w-lg border-t border-border pt-3 sm:pt-4">
             {[
               { v: "12.4M", l: "Verified Units" },
               { v: "99.999%", l: "Attestation" },
               { v: "47", l: "Jurisdictions" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="font-mono text-lg sm:text-2xl text-cyan">{s.v}</div>
+                <div className="font-mono text-base sm:text-2xl text-cyan">{s.v}</div>
                 <div className="font-mono text-[9px] sm:text-[10px] uppercase tracking-widest text-muted-foreground mt-1">
                   {s.l}
                 </div>
@@ -79,7 +79,7 @@ export function Hero() {
         </div>
 
         {/* RIGHT — robot */}
-        <div className="lg:col-span-5 relative h-[50vh] sm:h-[60vh] lg:h-[78vh] order-1 lg:order-2 perspective-card">
+        <div className="lg:col-span-5 relative h-[38vh] sm:h-[50vh] lg:h-[82vh] order-1 lg:order-2 perspective-card">
           <div className="absolute -inset-16 sm:-inset-20 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
           <img
             src={robot}
@@ -88,7 +88,7 @@ export function Hero() {
             height={1600}
             className="relative h-full w-full object-cover rounded-sm card-3d"
             style={{
-              objectPosition: "center 15%",
+              objectPosition: "center 0%",
               maskImage:
                 "linear-gradient(to bottom, black 80%, transparent 100%), linear-gradient(to left, black 88%, transparent 100%)",
               maskComposite: "intersect",
