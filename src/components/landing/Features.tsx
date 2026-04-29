@@ -43,7 +43,7 @@ export function Features() {
           {features.map((f, i) => (
             <div
               key={f.title}
-              id={i === 1 ? "compliance" : i === 2 ? "docs" : undefined}
+              id={i === 1 ? "compliance" : undefined}
               className="glass glass-hover rounded-sm p-8 group relative overflow-hidden scroll-mt-24"
             >
               <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
