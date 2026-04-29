@@ -29,18 +29,21 @@ export function Hero() {
           <h1 className="font-display text-[1.75rem] leading-[1.05] sm:text-4xl md:text-[2.4rem] lg:text-5xl xl:text-6xl font-bold tracking-tight tilt-3d">
             <span className="block text-foreground">The Universal</span>
             <span className="block text-foreground">Standard</span>
-            <span
-              className="block italic"
-              style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
-                background: "linear-gradient(135deg, oklch(0.82 0.18 200), oklch(0.78 0.22 320))",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-                backgroundClip: "text",
-                textShadow: "0 0 40px oklch(0.82 0.18 200 / 0.35)",
-              }}
-            >
-              for Humanoid Verify.
+            <span className="block text-foreground">
+              for{" "}
+              <span
+                className="italic"
+                style={{
+                  fontFamily: "'Playfair Display', Georgia, serif",
+                  background: "linear-gradient(135deg, oklch(0.82 0.18 200), oklch(0.78 0.22 320))",
+                  WebkitBackgroundClip: "text",
+                  WebkitTextFillColor: "transparent",
+                  backgroundClip: "text",
+                  textShadow: "0 0 40px oklch(0.82 0.18 200 / 0.35)",
+                }}
+              >
+                Humanoid Verify.
+              </span>
             </span>
           </h1>
 
