@@ -1,6 +1,6 @@
 export function CTA() {
   return (
-    <section id="enterprise" className="relative py-32 px-6 lg:px-12 overflow-hidden">
+    <section id="enterprise" className="relative py-24 md:py-32 px-6 lg:px-12 overflow-hidden">
       <div className="absolute inset-0 grid-terrain opacity-60 pointer-events-none" />
       <div
         className="absolute inset-0 pointer-events-none"
@@ -11,35 +11,29 @@ export function CTA() {
         <div className="font-mono text-xs uppercase tracking-[0.3em] text-cyan mb-6">
           — Domain Acquisition
         </div>
-        <h2 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight">
+        <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">
           HumanoidVerify.com <br />
           <span className="text-gradient">is for sale.</span>
         </h2>
-        <p className="mt-8 text-lg text-muted-foreground max-w-2xl mx-auto">
+        <p className="mt-6 md:mt-8 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
           A category-defining brand for the humanoid robotics era. Own the universal
           standard before your competitors do. Serious inquiries only.
         </p>
 
-        <div className="mt-10 inline-flex items-center gap-3 px-5 py-3 glass rounded-sm font-mono text-sm">
+        <a
+          href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
+          className="mt-10 inline-flex items-center gap-3 px-5 py-3 glass rounded-sm font-mono text-sm hover:border-primary/40 transition-colors"
+        >
           <span className="text-muted-foreground uppercase tracking-widest text-[10px]">Contact</span>
           <span className="text-cyan">tanjildiu@gmail.com</span>
-        </div>
+        </a>
 
-        <div className="mt-10 flex justify-center">
-          <a
-            href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20HumanoidVerify.com.%0A%0AOffer%3A%20%0ACompany%3A%20%0ATimeline%3A%20%0A%0AThanks."
-            className="px-10 py-4 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm glow-cyan hover:scale-[1.02] transition-transform"
-          >
-            Submit Offer
-          </a>
-        </div>
-
-        <div className="mt-24 pt-12 border-t border-border">
+        <div className="mt-20 md:mt-24 pt-12 border-t border-border">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground text-center mb-8">
             Relevant to leaders in
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 opacity-60">
-            {["TESLA", "XAI", "BOSTON DYNAMICS", "FIGURE", "AGILITY", "1X TECH"].map((c) => (
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 opacity-60">
+            {["TESLA", "BOSTON DYNAMICS", "FIGURE", "AGILITY", "1X TECH"].map((c) => (
               <div key={c} className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground text-center">
                 {c}
               </div>
