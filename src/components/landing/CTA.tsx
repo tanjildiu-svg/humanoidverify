@@ -36,7 +36,7 @@ export function CTA() {
           {showEmail && (
             <a
               href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
-              className="font-mono text-xs uppercase tracking-[0.2em] text-cyan hover:underline break-all animate-fade-in"
+              className="font-mono text-xs uppercase tracking-[0.2em] text-cyan hover:underline break-all email-reveal"
             >
               tanjildiu@gmail.com
             </a>
