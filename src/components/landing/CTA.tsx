@@ -21,10 +21,12 @@ export function CTA() {
         </p>
 
         <a
-          href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition"
-          className="btn-3d mt-6 inline-flex items-center gap-3 px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm"
+          href="mailto:tanjildiu@gmail.com?subject=Inquiry%3A%20HumanoidVerify.com%20Domain%20Acquisition&body=Hi%2C%20I%27m%20interested%20in%20acquiring%20HumanoidVerify.com.%20Please%20share%20pricing%20and%20next%20steps."
+          className="group relative mt-6 inline-flex items-center gap-3 px-8 py-3.5 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-[0.25em] rounded-sm overflow-hidden border border-primary/60 transition-all duration-500 hover:tracking-[0.35em] hover:shadow-[0_0_40px_oklch(0.82_0.18_200/0.6)]"
         >
-          Inquire
+          <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+          <span className="relative z-10">Inquire</span>
+          <span className="relative z-10 inline-block transition-transform duration-500 group-hover:translate-x-1">→</span>
         </a>
 
         <div className="mt-12 md:mt-16 pt-8 border-t border-border">
