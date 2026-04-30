@@ -9,7 +9,7 @@ export function Footer() {
         <button
           type="button"
           onClick={scrollTop}
-          className="btn-3d px-4 py-2 border border-primary/40 text-cyan hover:bg-primary/10 hover:glow-cyan-sm transition-all rounded-sm"
+          className="btn-3d sm:absolute sm:right-0 px-4 py-2 border border-primary/40 text-cyan hover:bg-primary/10 hover:glow-cyan-sm transition-all rounded-sm"
           aria-label="Back to top"
         >
           ↑ Back to Top
