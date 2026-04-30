@@ -4,8 +4,8 @@ export function Footer() {
 
   return (
     <footer className="border-t border-border px-6 lg:px-12 py-6 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-      <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div>© 2026 HumanoidVerify.com</div>
+      <div className="max-w-7xl mx-auto relative flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div className="text-center">© 2026 HumanoidVerify.com</div>
         <button
           type="button"
           onClick={scrollTop}
